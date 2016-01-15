@@ -2,6 +2,7 @@ Welcome to the chatter wiki!
 
 So the design goals of 'chatter':
 
+    o A purely web based tool
     o Fixed width font to allow copy/pastes of preformatted text (like 'ls -la' and ps(1) reports)
     o Simple as possible config: single script, no separate config files
     o Depend on web server for user/password access control (e.g. .htpasswd)
